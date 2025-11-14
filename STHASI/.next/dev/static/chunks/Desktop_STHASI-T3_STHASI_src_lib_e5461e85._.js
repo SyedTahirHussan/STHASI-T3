@@ -1,0 +1,3688 @@
+(globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/Desktop/STHASI-T3/STHASI/src/lib/utils.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "cn",
+    ()=>cn
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/clsx/dist/clsx.mjs [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/tailwind-merge/dist/bundle-mjs.mjs [app-client] (ecmascript)");
+;
+;
+function cn(...inputs) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["twMerge"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["clsx"])(inputs));
+}
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/Desktop/STHASI-T3/STHASI/src/lib/mock-drive-data.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "mockActivityLogs",
+    ()=>mockActivityLogs,
+    "mockAnalytics",
+    ()=>mockAnalytics,
+    "mockComments",
+    ()=>mockComments,
+    "mockFileVersions",
+    ()=>mockFileVersions,
+    "mockFiles",
+    ()=>mockFiles,
+    "mockFolders",
+    ()=>mockFolders,
+    "mockShareSettings",
+    ()=>mockShareSettings,
+    "mockStorageQuota",
+    ()=>mockStorageQuota
+]);
+const mockFolders = [
+    {
+        id: 'folder-1',
+        name: 'Documents',
+        parentId: null,
+        color: '#3b82f6',
+        icon: 'FileText',
+        isShared: false,
+        createdAt: new Date('2024-01-15'),
+        modifiedAt: new Date('2024-11-05'),
+        fileCount: 8,
+        size: 15728640
+    },
+    {
+        id: 'folder-2',
+        name: 'Images',
+        parentId: null,
+        color: '#10b981',
+        icon: 'Image',
+        isShared: true,
+        createdAt: new Date('2024-02-10'),
+        modifiedAt: new Date('2024-11-06'),
+        fileCount: 12,
+        size: 52428800
+    },
+    {
+        id: 'folder-3',
+        name: 'Projects',
+        parentId: null,
+        color: '#f59e0b',
+        icon: 'FolderGit2',
+        isShared: false,
+        createdAt: new Date('2024-03-20'),
+        modifiedAt: new Date('2024-11-07'),
+        fileCount: 25,
+        size: 104857600
+    },
+    {
+        id: 'folder-4',
+        name: 'Work',
+        parentId: 'folder-1',
+        color: '#8b5cf6',
+        icon: 'Briefcase',
+        isShared: true,
+        createdAt: new Date('2024-04-05'),
+        modifiedAt: new Date('2024-11-04'),
+        fileCount: 6,
+        size: 7340032
+    },
+    {
+        id: 'folder-5',
+        name: 'Personal',
+        parentId: 'folder-1',
+        color: '#ec4899',
+        icon: 'Heart',
+        isShared: false,
+        createdAt: new Date('2024-05-12'),
+        modifiedAt: new Date('2024-11-03'),
+        fileCount: 4,
+        size: 3145728
+    },
+    {
+        id: 'folder-6',
+        name: 'Code Snippets',
+        parentId: 'folder-3',
+        color: '#06b6d4',
+        icon: 'Code',
+        isShared: false,
+        createdAt: new Date('2024-06-18'),
+        modifiedAt: new Date('2024-11-08'),
+        fileCount: 15,
+        size: 524288
+    }
+];
+const mockFiles = [
+    {
+        id: 'file-1',
+        name: 'Project Proposal.pdf',
+        type: 'pdf',
+        extension: 'pdf',
+        size: 2097152,
+        mimeType: 'application/pdf',
+        url: '/mock/project-proposal.pdf',
+        thumbnailUrl: '/mock/thumbnails/pdf-thumb.png',
+        folderId: 'folder-4',
+        isStarred: true,
+        isShared: true,
+        shareSettings: {
+            fileId: 'file-1',
+            isPublic: false,
+            shareLink: 'https://drive.example.com/share/abc123',
+            sharedWith: [
+                {
+                    userId: 'user-2',
+                    email: 'jane.smith@example.com',
+                    name: 'Jane Smith',
+                    permission: 'view',
+                    sharedAt: new Date('2024-10-16')
+                },
+                {
+                    userId: 'user-3',
+                    email: 'bob.jones@example.com',
+                    name: 'Bob Jones',
+                    permission: 'view',
+                    sharedAt: new Date('2024-10-17')
+                }
+            ],
+            permissions: [
+                'view'
+            ],
+            allowDownload: true,
+            allowComments: true
+        },
+        tags: [
+            'work',
+            'important',
+            'q4-2024'
+        ],
+        uploadedAt: new Date('2024-10-15'),
+        modifiedAt: new Date('2024-10-20'),
+        accessedAt: new Date('2024-11-07'),
+        uploadedBy: 'john.doe@example.com',
+        description: 'Q4 2024 project proposal for client presentation',
+        version: 3,
+        conversationId: 'conv-123',
+        messageId: 'msg-456'
+    },
+    {
+        id: 'file-2',
+        name: 'Design Mockup.fig',
+        type: 'other',
+        extension: 'fig',
+        size: 8388608,
+        mimeType: 'application/octet-stream',
+        url: '/mock/design-mockup.fig',
+        thumbnailUrl: '/mock/thumbnails/figma-thumb.png',
+        folderId: 'folder-3',
+        isStarred: true,
+        isShared: false,
+        tags: [
+            'design',
+            'ui',
+            'mockup'
+        ],
+        uploadedAt: new Date('2024-09-22'),
+        modifiedAt: new Date('2024-11-01'),
+        accessedAt: new Date('2024-11-08'),
+        uploadedBy: 'jane.smith@example.com',
+        description: 'Latest UI design mockup for mobile app',
+        version: 7
+    },
+    {
+        id: 'file-3',
+        name: 'Vacation Photo.jpg',
+        type: 'image',
+        extension: 'jpg',
+        size: 4194304,
+        mimeType: 'image/jpeg',
+        url: '/mock/vacation-photo.jpg',
+        thumbnailUrl: '/mock/thumbnails/vacation-thumb.jpg',
+        folderId: 'folder-2',
+        isStarred: false,
+        isShared: true,
+        shareSettings: {
+            fileId: 'file-3',
+            isPublic: true,
+            shareLink: 'https://drive.example.com/public/xyz789',
+            sharedWith: [],
+            permissions: [
+                'view'
+            ],
+            allowDownload: true,
+            allowComments: false
+        },
+        tags: [
+            'vacation',
+            'summer',
+            '2024'
+        ],
+        uploadedAt: new Date('2024-07-10'),
+        modifiedAt: new Date('2024-07-10'),
+        accessedAt: new Date('2024-10-15'),
+        uploadedBy: 'john.doe@example.com',
+        version: 1
+    },
+    {
+        id: 'file-4',
+        name: 'Meeting Notes.docx',
+        type: 'document',
+        extension: 'docx',
+        size: 524288,
+        mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+        url: '/mock/meeting-notes.docx',
+        folderId: 'folder-4',
+        isStarred: false,
+        isShared: true,
+        tags: [
+            'meeting',
+            'notes',
+            'team'
+        ],
+        uploadedAt: new Date('2024-11-05'),
+        modifiedAt: new Date('2024-11-06'),
+        accessedAt: new Date('2024-11-06'),
+        uploadedBy: 'alice.johnson@example.com',
+        description: 'Weekly team meeting notes',
+        version: 2,
+        conversationId: 'conv-789'
+    },
+    {
+        id: 'file-5',
+        name: 'Budget Analysis.xlsx',
+        type: 'spreadsheet',
+        extension: 'xlsx',
+        size: 1048576,
+        mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+        url: '/mock/budget-analysis.xlsx',
+        folderId: 'folder-4',
+        isStarred: true,
+        isShared: false,
+        tags: [
+            'finance',
+            'budget',
+            '2024'
+        ],
+        uploadedAt: new Date('2024-10-01'),
+        modifiedAt: new Date('2024-11-03'),
+        accessedAt: new Date('2024-11-08'),
+        uploadedBy: 'bob.wilson@example.com',
+        description: '2024 annual budget analysis and projections',
+        version: 5
+    },
+    {
+        id: 'file-6',
+        name: 'React Component.tsx',
+        type: 'code',
+        extension: 'tsx',
+        size: 16384,
+        mimeType: 'text/plain',
+        url: '/mock/react-component.tsx',
+        folderId: 'folder-6',
+        isStarred: true,
+        isShared: false,
+        tags: [
+            'react',
+            'typescript',
+            'component'
+        ],
+        uploadedAt: new Date('2024-11-08'),
+        modifiedAt: new Date('2024-11-08'),
+        accessedAt: new Date('2024-11-08'),
+        uploadedBy: 'john.doe@example.com',
+        description: 'Reusable React component with TypeScript',
+        version: 1,
+        conversationId: 'conv-999'
+    },
+    {
+        id: 'file-7',
+        name: 'Presentation.pptx',
+        type: 'presentation',
+        extension: 'pptx',
+        size: 6291456,
+        mimeType: 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+        url: '/mock/presentation.pptx',
+        folderId: 'folder-3',
+        isStarred: false,
+        isShared: true,
+        tags: [
+            'presentation',
+            'client',
+            'demo'
+        ],
+        uploadedAt: new Date('2024-10-25'),
+        modifiedAt: new Date('2024-10-30'),
+        accessedAt: new Date('2024-11-01'),
+        uploadedBy: 'sarah.lee@example.com',
+        description: 'Client demo presentation',
+        version: 4
+    },
+    {
+        id: 'file-8',
+        name: 'Tutorial Video.mp4',
+        type: 'video',
+        extension: 'mp4',
+        size: 31457280,
+        mimeType: 'video/mp4',
+        url: '/mock/tutorial-video.mp4',
+        thumbnailUrl: '/mock/thumbnails/video-thumb.jpg',
+        folderId: 'folder-3',
+        isStarred: false,
+        isShared: false,
+        tags: [
+            'tutorial',
+            'video',
+            'training'
+        ],
+        uploadedAt: new Date('2024-09-15'),
+        modifiedAt: new Date('2024-09-15'),
+        accessedAt: new Date('2024-10-20'),
+        uploadedBy: 'mike.brown@example.com',
+        description: 'Step-by-step tutorial video',
+        version: 1
+    },
+    {
+        id: 'file-9',
+        name: 'Audio Recording.mp3',
+        type: 'audio',
+        extension: 'mp3',
+        size: 5242880,
+        mimeType: 'audio/mpeg',
+        url: '/mock/audio-recording.mp3',
+        folderId: null,
+        isStarred: false,
+        isShared: false,
+        tags: [
+            'audio',
+            'recording',
+            'interview'
+        ],
+        uploadedAt: new Date('2024-08-20'),
+        modifiedAt: new Date('2024-08-20'),
+        accessedAt: new Date('2024-09-10'),
+        uploadedBy: 'john.doe@example.com',
+        description: 'Interview recording',
+        version: 1
+    },
+    {
+        id: 'file-10',
+        name: 'Archive.zip',
+        type: 'archive',
+        extension: 'zip',
+        size: 15728640,
+        mimeType: 'application/zip',
+        url: '/mock/archive.zip',
+        folderId: 'folder-3',
+        isStarred: false,
+        isShared: false,
+        tags: [
+            'archive',
+            'backup'
+        ],
+        uploadedAt: new Date('2024-06-30'),
+        modifiedAt: new Date('2024-06-30'),
+        accessedAt: new Date('2024-07-15'),
+        uploadedBy: 'john.doe@example.com',
+        description: 'Project backup archive',
+        version: 1
+    },
+    {
+        id: 'file-11',
+        name: 'Screenshot 2024.png',
+        type: 'image',
+        extension: 'png',
+        size: 2097152,
+        mimeType: 'image/png',
+        url: '/mock/screenshot.png',
+        thumbnailUrl: '/mock/thumbnails/screenshot-thumb.png',
+        folderId: 'folder-2',
+        isStarred: false,
+        isShared: false,
+        tags: [
+            'screenshot'
+        ],
+        uploadedAt: new Date('2024-11-07'),
+        modifiedAt: new Date('2024-11-07'),
+        accessedAt: new Date('2024-11-07'),
+        uploadedBy: 'john.doe@example.com',
+        version: 1
+    },
+    {
+        id: 'file-12',
+        name: 'API Documentation.md',
+        type: 'code',
+        extension: 'md',
+        size: 32768,
+        mimeType: 'text/markdown',
+        url: '/mock/api-docs.md',
+        folderId: 'folder-6',
+        isStarred: true,
+        isShared: true,
+        tags: [
+            'documentation',
+            'api',
+            'markdown'
+        ],
+        uploadedAt: new Date('2024-11-01'),
+        modifiedAt: new Date('2024-11-07'),
+        accessedAt: new Date('2024-11-08'),
+        uploadedBy: 'dev.team@example.com',
+        description: 'Complete API documentation',
+        version: 3
+    }
+];
+const mockStorageQuota = {
+    total: 107374182400,
+    used: 85899345920,
+    breakdown: {
+        images: 21474836480,
+        videos: 32212254720,
+        documents: 16106127360,
+        audio: 10737418240,
+        other: 5368709120
+    }
+};
+const mockAnalytics = {
+    totalFiles: 152,
+    totalFolders: 18,
+    storageUsage: mockStorageQuota,
+    recentUploads: [
+        {
+            date: '2024-11-08',
+            count: 12,
+            size: 24117248
+        },
+        {
+            date: '2024-11-07',
+            count: 8,
+            size: 16777216
+        },
+        {
+            date: '2024-11-06',
+            count: 15,
+            size: 31457280
+        },
+        {
+            date: '2024-11-05',
+            count: 10,
+            size: 20971520
+        },
+        {
+            date: '2024-11-04',
+            count: 6,
+            size: 10485760
+        },
+        {
+            date: '2024-11-03',
+            count: 9,
+            size: 18874368
+        },
+        {
+            date: '2024-11-02',
+            count: 11,
+            size: 23068672
+        }
+    ],
+    mostAccessedFiles: [
+        {
+            file: mockFiles[0],
+            accessCount: 45
+        },
+        {
+            file: mockFiles[1],
+            accessCount: 38
+        },
+        {
+            file: mockFiles[4],
+            accessCount: 32
+        },
+        {
+            file: mockFiles[5],
+            accessCount: 28
+        },
+        {
+            file: mockFiles[11],
+            accessCount: 25
+        }
+    ],
+    fileTypeDistribution: [
+        {
+            type: 'image',
+            count: 45,
+            size: 21474836480,
+            percentage: 25
+        },
+        {
+            type: 'video',
+            count: 12,
+            size: 32212254720,
+            percentage: 37.5
+        },
+        {
+            type: 'document',
+            count: 35,
+            size: 16106127360,
+            percentage: 18.75
+        },
+        {
+            type: 'pdf',
+            count: 18,
+            size: 8053063680,
+            percentage: 9.375
+        },
+        {
+            type: 'code',
+            count: 25,
+            size: 524288,
+            percentage: 0.6
+        },
+        {
+            type: 'spreadsheet',
+            count: 8,
+            size: 4194304,
+            percentage: 4.8
+        },
+        {
+            type: 'presentation',
+            count: 5,
+            size: 2621440,
+            percentage: 3
+        },
+        {
+            type: 'audio',
+            count: 3,
+            size: 10737418240,
+            percentage: 12.5
+        },
+        {
+            type: 'archive',
+            count: 1,
+            size: 15728640,
+            percentage: 1.8
+        }
+    ],
+    unusedFiles: [
+        mockFiles[8],
+        mockFiles[9]
+    ],
+    duplicates: [
+        [
+            mockFiles[2]
+        ],
+        [
+            mockFiles[10]
+        ]
+    ],
+    storageGrowth: [
+        {
+            date: '2024-05-01',
+            used: 32212254720
+        },
+        {
+            date: '2024-06-01',
+            used: 42949672960
+        },
+        {
+            date: '2024-07-01',
+            used: 53687091200
+        },
+        {
+            date: '2024-08-01',
+            used: 64424509440
+        },
+        {
+            date: '2024-09-01',
+            used: 70866960384
+        },
+        {
+            date: '2024-10-01',
+            used: 77309411328
+        },
+        {
+            date: '2024-11-01',
+            used: 85899345920
+        }
+    ]
+};
+const mockShareSettings = [
+    {
+        fileId: 'file-1',
+        isPublic: true,
+        shareLink: 'https://drive.example.com/share/abc123',
+        expiresAt: new Date('2024-12-31'),
+        permissions: [
+            'view',
+            'comment'
+        ],
+        sharedWith: [
+            {
+                userId: 'user-1',
+                email: 'client@example.com',
+                name: 'Client User',
+                permission: 'view',
+                sharedAt: new Date('2024-10-20')
+            },
+            {
+                userId: 'user-2',
+                email: 'team@example.com',
+                name: 'Team Member',
+                permission: 'edit',
+                sharedAt: new Date('2024-10-21')
+            }
+        ],
+        allowDownload: true,
+        allowComments: true
+    }
+];
+const mockActivityLogs = [
+    {
+        id: 'activity-1',
+        type: 'upload',
+        fileId: 'file-6',
+        fileName: 'React Component.tsx',
+        userId: 'user-123',
+        userName: 'John Doe',
+        timestamp: new Date('2024-11-08T10:30:00'),
+        details: 'Uploaded new file'
+    },
+    {
+        id: 'activity-2',
+        type: 'share',
+        fileId: 'file-1',
+        fileName: 'Project Proposal.pdf',
+        userId: 'user-123',
+        userName: 'John Doe',
+        timestamp: new Date('2024-11-07T15:45:00'),
+        details: 'Shared with client@example.com'
+    },
+    {
+        id: 'activity-3',
+        type: 'edit',
+        fileId: 'file-4',
+        fileName: 'Meeting Notes.docx',
+        userId: 'user-456',
+        userName: 'Alice Johnson',
+        timestamp: new Date('2024-11-06T09:20:00'),
+        details: 'Modified document'
+    },
+    {
+        id: 'activity-4',
+        type: 'download',
+        fileId: 'file-5',
+        fileName: 'Budget Analysis.xlsx',
+        userId: 'user-789',
+        userName: 'Bob Wilson',
+        timestamp: new Date('2024-11-08T14:10:00'),
+        details: 'Downloaded file'
+    }
+];
+const mockComments = [
+    {
+        id: 'comment-1',
+        fileId: 'file-1',
+        userId: 'user-1',
+        userName: 'Client User',
+        userAvatar: '/avatars/client.jpg',
+        content: 'This looks great! Can we adjust the timeline on page 3?',
+        createdAt: new Date('2024-10-22T11:30:00'),
+        replies: [
+            {
+                id: 'comment-2',
+                fileId: 'file-1',
+                userId: 'user-123',
+                userName: 'John Doe',
+                content: 'Sure, I\'ll update it today.',
+                createdAt: new Date('2024-10-22T14:20:00'),
+                replies: [],
+                isResolved: false
+            }
+        ],
+        isResolved: true
+    }
+];
+const mockFileVersions = [
+    {
+        id: 'version-1',
+        fileId: 'file-1',
+        versionNumber: 1,
+        size: 1572864,
+        url: '/mock/project-proposal-v1.pdf',
+        createdAt: new Date('2024-10-15'),
+        createdBy: 'john.doe@example.com',
+        comment: 'Initial draft'
+    },
+    {
+        id: 'version-2',
+        fileId: 'file-1',
+        versionNumber: 2,
+        size: 1835008,
+        url: '/mock/project-proposal-v2.pdf',
+        createdAt: new Date('2024-10-18'),
+        createdBy: 'john.doe@example.com',
+        comment: 'Added budget section'
+    },
+    {
+        id: 'version-3',
+        fileId: 'file-1',
+        versionNumber: 3,
+        size: 2097152,
+        url: '/mock/project-proposal-v3.pdf',
+        createdAt: new Date('2024-10-20'),
+        createdBy: 'john.doe@example.com',
+        comment: 'Final version with timeline adjustments'
+    }
+];
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/Desktop/STHASI-T3/STHASI/src/lib/drive-utils.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "calculateStoragePercentage",
+    ()=>calculateStoragePercentage,
+    "canPreviewFile",
+    ()=>canPreviewFile,
+    "downloadFile",
+    ()=>downloadFile,
+    "downloadMultipleFiles",
+    ()=>downloadMultipleFiles,
+    "extractUniqueTags",
+    ()=>extractUniqueTags,
+    "filterFiles",
+    ()=>filterFiles,
+    "formatDate",
+    ()=>formatDate,
+    "formatFileSize",
+    ()=>formatFileSize,
+    "formatRelativeTime",
+    ()=>formatRelativeTime,
+    "generateShareLink",
+    ()=>generateShareLink,
+    "getFileIcon",
+    ()=>getFileIcon,
+    "getFileType",
+    ()=>getFileType,
+    "getFileTypeColor",
+    ()=>getFileTypeColor,
+    "groupFilesByDate",
+    ()=>groupFilesByDate,
+    "sortFiles",
+    ()=>sortFiles,
+    "validateFile",
+    ()=>validateFile
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$text$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__FileText$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/file-text.js [app-client] (ecmascript) <export default as FileText>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Image$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/image.js [app-client] (ecmascript) <export default as Image>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$video$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Video$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/video.js [app-client] (ecmascript) <export default as Video>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$music$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Music$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/music.js [app-client] (ecmascript) <export default as Music>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$spreadsheet$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__FileSpreadsheet$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/file-spreadsheet.js [app-client] (ecmascript) <export default as FileSpreadsheet>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$presentation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Presentation$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/presentation.js [app-client] (ecmascript) <export default as Presentation>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$code$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__FileCode$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/file-code.js [app-client] (ecmascript) <export default as FileCode>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$archive$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Archive$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/archive.js [app-client] (ecmascript) <export default as Archive>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__File$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/lucide-react/dist/esm/icons/file.js [app-client] (ecmascript) <export default as File>");
+;
+function formatFileSize(bytes) {
+    if (bytes === 0) return '0 Bytes';
+    const k = 1024;
+    const sizes = [
+        'Bytes',
+        'KB',
+        'MB',
+        'GB',
+        'TB'
+    ];
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+    return Math.round(bytes / Math.pow(k, i) * 100) / 100 + ' ' + sizes[i];
+}
+function getFileType(extension) {
+    const ext = extension.toLowerCase();
+    // Images
+    if ([
+        'jpg',
+        'jpeg',
+        'png',
+        'gif',
+        'bmp',
+        'svg',
+        'webp',
+        'ico'
+    ].includes(ext)) {
+        return 'image';
+    }
+    // Videos
+    if ([
+        'mp4',
+        'avi',
+        'mov',
+        'wmv',
+        'flv',
+        'mkv',
+        'webm'
+    ].includes(ext)) {
+        return 'video';
+    }
+    // Audio
+    if ([
+        'mp3',
+        'wav',
+        'ogg',
+        'flac',
+        'aac',
+        'm4a'
+    ].includes(ext)) {
+        return 'audio';
+    }
+    // Documents
+    if ([
+        'doc',
+        'docx',
+        'txt',
+        'rtf',
+        'odt'
+    ].includes(ext)) {
+        return 'document';
+    }
+    // Spreadsheets
+    if ([
+        'xls',
+        'xlsx',
+        'csv',
+        'ods'
+    ].includes(ext)) {
+        return 'spreadsheet';
+    }
+    // Presentations
+    if ([
+        'ppt',
+        'pptx',
+        'odp',
+        'key'
+    ].includes(ext)) {
+        return 'presentation';
+    }
+    // PDFs
+    if (ext === 'pdf') {
+        return 'pdf';
+    }
+    // Code
+    if ([
+        'js',
+        'jsx',
+        'ts',
+        'tsx',
+        'py',
+        'java',
+        'c',
+        'cpp',
+        'cs',
+        'php',
+        'rb',
+        'go',
+        'rs',
+        'swift',
+        'kt',
+        'dart',
+        'html',
+        'css',
+        'scss',
+        'json',
+        'xml',
+        'yaml',
+        'yml',
+        'md',
+        'sql',
+        'sh',
+        'bash'
+    ].includes(ext)) {
+        return 'code';
+    }
+    // Archives
+    if ([
+        'zip',
+        'rar',
+        '7z',
+        'tar',
+        'gz',
+        'bz2',
+        'xz'
+    ].includes(ext)) {
+        return 'archive';
+    }
+    return 'other';
+}
+function getFileIcon(type) {
+    switch(type){
+        case 'image':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Image$3e$__["Image"];
+        case 'video':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$video$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Video$3e$__["Video"];
+        case 'audio':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$music$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Music$3e$__["Music"];
+        case 'document':
+        case 'pdf':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$text$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__FileText$3e$__["FileText"];
+        case 'spreadsheet':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$spreadsheet$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__FileSpreadsheet$3e$__["FileSpreadsheet"];
+        case 'presentation':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$presentation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Presentation$3e$__["Presentation"];
+        case 'code':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$code$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__FileCode$3e$__["FileCode"];
+        case 'archive':
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$archive$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Archive$3e$__["Archive"];
+        default:
+            return __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__File$3e$__["File"];
+    }
+}
+function getFileTypeColor(type) {
+    switch(type){
+        case 'image':
+            return 'text-green-500';
+        case 'video':
+            return 'text-purple-500';
+        case 'audio':
+            return 'text-pink-500';
+        case 'document':
+            return 'text-blue-500';
+        case 'spreadsheet':
+            return 'text-emerald-500';
+        case 'presentation':
+            return 'text-orange-500';
+        case 'pdf':
+            return 'text-red-500';
+        case 'code':
+            return 'text-cyan-500';
+        case 'archive':
+            return 'text-yellow-500';
+        default:
+            return 'text-gray-500';
+    }
+}
+function formatRelativeTime(date) {
+    const now = new Date();
+    const diffMs = now.getTime() - date.getTime();
+    const diffSec = Math.floor(diffMs / 1000);
+    const diffMin = Math.floor(diffSec / 60);
+    const diffHour = Math.floor(diffMin / 60);
+    const diffDay = Math.floor(diffHour / 24);
+    if (diffSec < 60) return 'Just now';
+    if (diffMin < 60) return `${diffMin} minute${diffMin > 1 ? 's' : ''} ago`;
+    if (diffHour < 24) return `${diffHour} hour${diffHour > 1 ? 's' : ''} ago`;
+    if (diffDay < 7) return `${diffDay} day${diffDay > 1 ? 's' : ''} ago`;
+    if (diffDay < 30) return `${Math.floor(diffDay / 7)} week${Math.floor(diffDay / 7) > 1 ? 's' : ''} ago`;
+    if (diffDay < 365) return `${Math.floor(diffDay / 30)} month${Math.floor(diffDay / 30) > 1 ? 's' : ''} ago`;
+    return `${Math.floor(diffDay / 365)} year${Math.floor(diffDay / 365) > 1 ? 's' : ''} ago`;
+}
+function formatDate(date) {
+    return new Intl.DateTimeFormat('en-US', {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+    }).format(date);
+}
+function filterFiles(files, filter) {
+    if (!filter) return files;
+    return files.filter((file)=>{
+        // Text search
+        if (filter.query) {
+            const query = filter.query.toLowerCase();
+            const matchesName = file.name.toLowerCase().includes(query);
+            const matchesTags = file.tags.some((tag)=>tag.toLowerCase().includes(query));
+            const matchesDescription = file.description?.toLowerCase().includes(query);
+            if (!matchesName && !matchesTags && !matchesDescription) {
+                return false;
+            }
+        }
+        // File type filter
+        if (filter.fileTypes.length > 0 && !filter.fileTypes.includes(file.type)) {
+            return false;
+        }
+        // Date range filter
+        if (filter.dateRange) {
+            const fileDate = new Date(file.uploadedAt);
+            if (fileDate < filter.dateRange.start || fileDate > filter.dateRange.end) {
+                return false;
+            }
+        }
+        // Size range filter
+        if (filter.sizeRange) {
+            if (file.size < filter.sizeRange.min || file.size > filter.sizeRange.max) {
+                return false;
+            }
+        }
+        // Tags filter
+        if (filter.tags.length > 0) {
+            const hasTag = filter.tags.some((tag)=>file.tags.includes(tag));
+            if (!hasTag) return false;
+        }
+        // Folder filter
+        if (filter.folderId !== undefined && file.folderId !== filter.folderId) {
+            return false;
+        }
+        // Starred filter
+        if (filter.isStarred !== undefined && file.isStarred !== filter.isStarred) {
+            return false;
+        }
+        // Shared filter
+        if (filter.isShared !== undefined && file.isShared !== filter.isShared) {
+            return false;
+        }
+        // Uploaded by filter
+        if (filter.uploadedBy && file.uploadedBy !== filter.uploadedBy) {
+            return false;
+        }
+        return true;
+    });
+}
+function sortFiles(files, sortBy, order) {
+    const sorted = [
+        ...files
+    ].sort((a, b)=>{
+        let comparison = 0;
+        switch(sortBy){
+            case 'name':
+                comparison = a.name.localeCompare(b.name);
+                break;
+            case 'date':
+                comparison = new Date(a.uploadedAt).getTime() - new Date(b.uploadedAt).getTime();
+                break;
+            case 'size':
+                comparison = a.size - b.size;
+                break;
+            case 'type':
+                comparison = a.type.localeCompare(b.type);
+                break;
+            case 'modified':
+                comparison = new Date(a.modifiedAt).getTime() - new Date(b.modifiedAt).getTime();
+                break;
+        }
+        return order === 'asc' ? comparison : -comparison;
+    });
+    return sorted;
+}
+function canPreviewFile(file) {
+    return [
+        'image',
+        'pdf',
+        'code',
+        'document',
+        'video',
+        'audio'
+    ].includes(file.type);
+}
+function generateShareLink(fileId) {
+    return `https://drive.example.com/share/${fileId}`;
+}
+function calculateStoragePercentage(used, total) {
+    return Math.round(used / total * 100);
+}
+function extractUniqueTags(files) {
+    const tags = new Set();
+    files.forEach((file)=>{
+        file.tags.forEach((tag)=>tags.add(tag));
+    });
+    return Array.from(tags).sort();
+}
+function groupFilesByDate(files) {
+    const groups = {
+        today: [],
+        yesterday: [],
+        thisWeek: [],
+        thisMonth: [],
+        older: []
+    };
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const yesterday = new Date(today);
+    yesterday.setDate(yesterday.getDate() - 1);
+    const weekAgo = new Date(today);
+    weekAgo.setDate(weekAgo.getDate() - 7);
+    const monthAgo = new Date(today);
+    monthAgo.setMonth(monthAgo.getMonth() - 1);
+    files.forEach((file)=>{
+        const fileDate = new Date(file.uploadedAt);
+        if (fileDate >= today) {
+            groups.today.push(file);
+        } else if (fileDate >= yesterday) {
+            groups.yesterday.push(file);
+        } else if (fileDate >= weekAgo) {
+            groups.thisWeek.push(file);
+        } else if (fileDate >= monthAgo) {
+            groups.thisMonth.push(file);
+        } else {
+            groups.older.push(file);
+        }
+    });
+    return groups;
+}
+function validateFile(file, maxSize, allowedTypes) {
+    // Check size
+    if (maxSize && file.size > maxSize) {
+        return {
+            valid: false,
+            error: `File size exceeds ${formatFileSize(maxSize)}`
+        };
+    }
+    // Check type
+    if (allowedTypes && allowedTypes.length > 0) {
+        const ext = file.name.split('.').pop()?.toLowerCase();
+        if (!ext || !allowedTypes.includes(ext)) {
+            return {
+                valid: false,
+                error: `File type not allowed. Allowed types: ${allowedTypes.join(', ')}`
+            };
+        }
+    }
+    return {
+        valid: true
+    };
+}
+async function downloadFile(file) {
+    // In a real app, this would trigger an actual download
+    console.log(`Downloading file: ${file.name}`);
+    // Simulate download
+    const link = document.createElement('a');
+    link.href = file.url;
+    link.download = file.name;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+async function downloadMultipleFiles(files) {
+    console.log(`Downloading ${files.length} files as zip`);
+// In a real app, this would create a zip and download
+}
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/Desktop/STHASI-T3/STHASI/src/lib/mock-projects-data.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "getAIInsightsByProjectId",
+    ()=>getAIInsightsByProjectId,
+    "getActivitiesByProjectId",
+    ()=>getActivitiesByProjectId,
+    "getCommentsByTaskId",
+    ()=>getCommentsByTaskId,
+    "getMilestonesByProjectId",
+    ()=>getMilestonesByProjectId,
+    "getNotificationsByUserId",
+    ()=>getNotificationsByUserId,
+    "getProjectById",
+    ()=>getProjectById,
+    "getTasksByProjectId",
+    ()=>getTasksByProjectId,
+    "getTeamMemberById",
+    ()=>getTeamMemberById,
+    "getWorkflowsByProjectId",
+    ()=>getWorkflowsByProjectId,
+    "mockAIInsights",
+    ()=>mockAIInsights,
+    "mockActivities",
+    ()=>mockActivities,
+    "mockComments",
+    ()=>mockComments,
+    "mockMilestones",
+    ()=>mockMilestones,
+    "mockNotifications",
+    ()=>mockNotifications,
+    "mockProjectAnalytics",
+    ()=>mockProjectAnalytics,
+    "mockProjectTemplates",
+    ()=>mockProjectTemplates,
+    "mockProjects",
+    ()=>mockProjects,
+    "mockSavedViews",
+    ()=>mockSavedViews,
+    "mockTasks",
+    ()=>mockTasks,
+    "mockTeamMembers",
+    ()=>mockTeamMembers,
+    "mockTimeEntries",
+    ()=>mockTimeEntries,
+    "mockWorkflows",
+    ()=>mockWorkflows
+]);
+const mockTeamMembers = [
+    {
+        id: "user-1",
+        name: "Sarah Chen",
+        email: "sarah.chen@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+        role: "Product Manager",
+        department: "Product",
+        skills: [
+            "Product Strategy",
+            "UX Design",
+            "Agile",
+            "Roadmapping"
+        ],
+        availability: 100,
+        hourlyRate: 120,
+        currentWorkload: 35,
+        maxCapacity: 40,
+        timezone: "America/New_York",
+        status: "active",
+        joinedAt: new Date("2023-01-15")
+    },
+    {
+        id: "user-2",
+        name: "Marcus Johnson",
+        email: "marcus.j@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus",
+        role: "Senior Developer",
+        department: "Engineering",
+        skills: [
+            "React",
+            "Node.js",
+            "TypeScript",
+            "AWS",
+            "GraphQL"
+        ],
+        availability: 100,
+        hourlyRate: 150,
+        currentWorkload: 38,
+        maxCapacity: 40,
+        timezone: "America/Los_Angeles",
+        status: "active",
+        joinedAt: new Date("2022-06-01")
+    },
+    {
+        id: "user-3",
+        name: "Elena Rodriguez",
+        email: "elena.r@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Elena",
+        role: "UX/UI Designer",
+        department: "Design",
+        skills: [
+            "Figma",
+            "UI Design",
+            "User Research",
+            "Prototyping"
+        ],
+        availability: 75,
+        hourlyRate: 110,
+        currentWorkload: 30,
+        maxCapacity: 40,
+        timezone: "Europe/Madrid",
+        status: "active",
+        joinedAt: new Date("2023-03-20")
+    },
+    {
+        id: "user-4",
+        name: "David Kim",
+        email: "david.kim@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
+        role: "Backend Developer",
+        department: "Engineering",
+        skills: [
+            "Python",
+            "Django",
+            "PostgreSQL",
+            "Docker",
+            "Redis"
+        ],
+        availability: 100,
+        hourlyRate: 140,
+        currentWorkload: 32,
+        maxCapacity: 40,
+        timezone: "America/Chicago",
+        status: "busy",
+        joinedAt: new Date("2022-09-10")
+    },
+    {
+        id: "user-5",
+        name: "Aisha Patel",
+        email: "aisha.p@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Aisha",
+        role: "QA Engineer",
+        department: "Quality Assurance",
+        skills: [
+            "Test Automation",
+            "Selenium",
+            "Jest",
+            "Cypress"
+        ],
+        availability: 100,
+        hourlyRate: 100,
+        currentWorkload: 28,
+        maxCapacity: 40,
+        timezone: "Asia/Dubai",
+        status: "active",
+        joinedAt: new Date("2023-07-01")
+    },
+    {
+        id: "user-6",
+        name: "James Wilson",
+        email: "james.w@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=James",
+        role: "DevOps Engineer",
+        department: "Engineering",
+        skills: [
+            "Kubernetes",
+            "CI/CD",
+            "AWS",
+            "Terraform",
+            "Monitoring"
+        ],
+        availability: 100,
+        hourlyRate: 145,
+        currentWorkload: 36,
+        maxCapacity: 40,
+        timezone: "America/New_York",
+        status: "active",
+        joinedAt: new Date("2022-04-15")
+    },
+    {
+        id: "user-7",
+        name: "Yuki Tanaka",
+        email: "yuki.t@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Yuki",
+        role: "Data Scientist",
+        department: "Data",
+        skills: [
+            "Python",
+            "Machine Learning",
+            "TensorFlow",
+            "SQL",
+            "R"
+        ],
+        availability: 80,
+        hourlyRate: 160,
+        currentWorkload: 32,
+        maxCapacity: 40,
+        timezone: "Asia/Tokyo",
+        status: "active",
+        joinedAt: new Date("2023-02-01")
+    },
+    {
+        id: "user-8",
+        name: "Oliver Brown",
+        email: "oliver.b@company.com",
+        avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Oliver",
+        role: "Marketing Manager",
+        department: "Marketing",
+        skills: [
+            "Content Strategy",
+            "SEO",
+            "Analytics",
+            "Social Media"
+        ],
+        availability: 100,
+        hourlyRate: 95,
+        currentWorkload: 30,
+        maxCapacity: 40,
+        timezone: "Europe/London",
+        status: "away",
+        joinedAt: new Date("2023-05-10")
+    }
+];
+const mockProjects = [
+    {
+        id: "proj-1",
+        name: "E-Commerce Platform Redesign",
+        description: "Complete overhaul of the customer-facing e-commerce platform with focus on mobile-first design and improved checkout flow.",
+        status: "active",
+        priority: "high",
+        visibility: "team",
+        color: "#3b82f6",
+        icon: "ShoppingCart",
+        startDate: new Date("2024-10-01"),
+        endDate: new Date("2025-03-31"),
+        createdAt: new Date("2024-09-15"),
+        updatedAt: new Date("2024-11-09"),
+        ownerId: "user-1",
+        teamMembers: [
+            "user-1",
+            "user-2",
+            "user-3",
+            "user-5"
+        ],
+        progress: 67,
+        completedTasks: 42,
+        totalTasks: 63,
+        budget: {
+            total: 250000,
+            spent: 145000,
+            remaining: 105000,
+            currency: "USD",
+            type: "fixed",
+            startDate: new Date("2024-10-01"),
+            endDate: new Date("2025-03-31"),
+            lastUpdated: new Date("2024-11-09"),
+            alertThreshold: 80,
+            isOverBudget: false,
+            categories: [
+                {
+                    id: "cat-1",
+                    name: "Development",
+                    allocated: 150000,
+                    spent: 85000
+                },
+                {
+                    id: "cat-2",
+                    name: "Design",
+                    allocated: 50000,
+                    spent: 32000
+                },
+                {
+                    id: "cat-3",
+                    name: "Testing",
+                    allocated: 30000,
+                    spent: 18000
+                },
+                {
+                    id: "cat-4",
+                    name: "Infrastructure",
+                    allocated: 20000,
+                    spent: 10000
+                }
+            ]
+        },
+        tags: [
+            "e-commerce",
+            "redesign",
+            "mobile",
+            "Q1-2025"
+        ],
+        settings: {
+            defaultView: "board",
+            enableTimeTracking: true,
+            enableBudgetTracking: true,
+            enableClientAccess: false,
+            autoArchiveCompletedTasks: true,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "stage-1",
+                    name: "Backlog",
+                    color: "#94a3b8",
+                    order: 1,
+                    isDefault: true
+                },
+                {
+                    id: "stage-2",
+                    name: "To Do",
+                    color: "#64748b",
+                    order: 2
+                },
+                {
+                    id: "stage-3",
+                    name: "In Progress",
+                    color: "#3b82f6",
+                    order: 3
+                },
+                {
+                    id: "stage-4",
+                    name: "In Review",
+                    color: "#f59e0b",
+                    order: 4
+                },
+                {
+                    id: "stage-5",
+                    name: "Done",
+                    color: "#10b981",
+                    order: 5
+                }
+            ]
+        },
+        health: {
+            overall: "good",
+            schedule: "on-track",
+            budget: "on-budget",
+            scope: "on-scope",
+            teamMorale: "high",
+            riskScore: 25,
+            lastUpdated: new Date("2024-11-09")
+        },
+        integrations: [
+            {
+                id: "int-1",
+                type: "github",
+                projectId: "proj-1",
+                enabled: true,
+                config: {
+                    repo: "company/ecommerce-frontend"
+                },
+                status: "connected",
+                lastSync: new Date("2024-11-09T10:30:00"),
+                connectedAt: new Date("2024-10-01"),
+                connectedBy: "user-2"
+            },
+            {
+                id: "int-2",
+                type: "figma",
+                projectId: "proj-1",
+                enabled: true,
+                config: {
+                    fileId: "abc123xyz"
+                },
+                status: "connected",
+                lastSync: new Date("2024-11-09T09:15:00"),
+                connectedAt: new Date("2024-10-01"),
+                connectedBy: "user-3"
+            }
+        ]
+    },
+    {
+        id: "proj-2",
+        name: "AI-Powered Analytics Dashboard",
+        description: "Development of an advanced analytics dashboard with AI-driven insights, predictive modeling, and real-time data visualization.",
+        status: "active",
+        priority: "urgent",
+        visibility: "team",
+        color: "#8b5cf6",
+        icon: "BarChart",
+        startDate: new Date("2024-09-01"),
+        endDate: new Date("2025-02-28"),
+        createdAt: new Date("2024-08-20"),
+        updatedAt: new Date("2024-11-10"),
+        ownerId: "user-1",
+        teamMembers: [
+            "user-1",
+            "user-2",
+            "user-4",
+            "user-7"
+        ],
+        progress: 78,
+        completedTasks: 56,
+        totalTasks: 72,
+        budget: {
+            total: 180000,
+            spent: 125000,
+            remaining: 55000,
+            currency: "USD",
+            type: "time-and-materials",
+            startDate: new Date("2024-09-01"),
+            endDate: new Date("2025-02-28"),
+            lastUpdated: new Date("2024-11-10"),
+            alertThreshold: 85,
+            isOverBudget: false
+        },
+        tags: [
+            "AI",
+            "analytics",
+            "dashboard",
+            "data-viz"
+        ],
+        settings: {
+            defaultView: "gantt",
+            enableTimeTracking: true,
+            enableBudgetTracking: true,
+            enableClientAccess: true,
+            autoArchiveCompletedTasks: false,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "stage-1",
+                    name: "Backlog",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "stage-2",
+                    name: "Ready",
+                    color: "#64748b",
+                    order: 2
+                },
+                {
+                    id: "stage-3",
+                    name: "Development",
+                    color: "#3b82f6",
+                    order: 3
+                },
+                {
+                    id: "stage-4",
+                    name: "Review",
+                    color: "#f59e0b",
+                    order: 4
+                },
+                {
+                    id: "stage-5",
+                    name: "Testing",
+                    color: "#ec4899",
+                    order: 5
+                },
+                {
+                    id: "stage-6",
+                    name: "Deployed",
+                    color: "#10b981",
+                    order: 6
+                }
+            ]
+        },
+        health: {
+            overall: "excellent",
+            schedule: "on-track",
+            budget: "on-budget",
+            scope: "on-scope",
+            teamMorale: "high",
+            riskScore: 15,
+            lastUpdated: new Date("2024-11-10")
+        }
+    },
+    {
+        id: "proj-3",
+        name: "Mobile App Development",
+        description: "Native mobile applications for iOS and Android with offline-first architecture and seamless cloud sync.",
+        status: "planning",
+        priority: "medium",
+        visibility: "team",
+        color: "#06b6d4",
+        icon: "Smartphone",
+        startDate: new Date("2025-01-15"),
+        endDate: new Date("2025-08-31"),
+        createdAt: new Date("2024-11-01"),
+        updatedAt: new Date("2024-11-08"),
+        ownerId: "user-1",
+        teamMembers: [
+            "user-1",
+            "user-2",
+            "user-3",
+            "user-5",
+            "user-6"
+        ],
+        progress: 12,
+        completedTasks: 5,
+        totalTasks: 42,
+        budget: {
+            total: 320000,
+            spent: 15000,
+            remaining: 305000,
+            currency: "USD",
+            type: "fixed",
+            startDate: new Date("2025-01-15"),
+            endDate: new Date("2025-08-31"),
+            lastUpdated: new Date("2024-11-08"),
+            alertThreshold: 75,
+            isOverBudget: false
+        },
+        tags: [
+            "mobile",
+            "iOS",
+            "Android",
+            "app"
+        ],
+        settings: {
+            defaultView: "list",
+            enableTimeTracking: true,
+            enableBudgetTracking: true,
+            enableClientAccess: false,
+            autoArchiveCompletedTasks: true,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: false,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: false,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "stage-1",
+                    name: "Backlog",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "stage-2",
+                    name: "To Do",
+                    color: "#64748b",
+                    order: 2
+                },
+                {
+                    id: "stage-3",
+                    name: "In Progress",
+                    color: "#3b82f6",
+                    order: 3
+                },
+                {
+                    id: "stage-4",
+                    name: "Done",
+                    color: "#10b981",
+                    order: 4
+                }
+            ]
+        },
+        health: {
+            overall: "good",
+            schedule: "on-track",
+            budget: "on-budget",
+            scope: "on-scope",
+            teamMorale: "medium",
+            riskScore: 30,
+            lastUpdated: new Date("2024-11-08")
+        }
+    },
+    {
+        id: "proj-4",
+        name: "Marketing Campaign Q4 2024",
+        description: "Multi-channel marketing campaign for product launch including social media, email, and content marketing.",
+        status: "completed",
+        priority: "high",
+        visibility: "organization",
+        color: "#f59e0b",
+        icon: "Megaphone",
+        startDate: new Date("2024-08-01"),
+        endDate: new Date("2024-10-31"),
+        createdAt: new Date("2024-07-15"),
+        updatedAt: new Date("2024-10-31"),
+        ownerId: "user-8",
+        teamMembers: [
+            "user-8",
+            "user-3"
+        ],
+        progress: 100,
+        completedTasks: 38,
+        totalTasks: 38,
+        budget: {
+            total: 75000,
+            spent: 72000,
+            remaining: 3000,
+            currency: "USD",
+            type: "fixed",
+            startDate: new Date("2024-08-01"),
+            endDate: new Date("2024-10-31"),
+            lastUpdated: new Date("2024-10-31"),
+            alertThreshold: 90,
+            isOverBudget: false
+        },
+        tags: [
+            "marketing",
+            "campaign",
+            "Q4",
+            "launch"
+        ],
+        settings: {
+            defaultView: "calendar",
+            enableTimeTracking: false,
+            enableBudgetTracking: true,
+            enableClientAccess: false,
+            autoArchiveCompletedTasks: true,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "stage-1",
+                    name: "Planning",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "stage-2",
+                    name: "In Progress",
+                    color: "#3b82f6",
+                    order: 2
+                },
+                {
+                    id: "stage-3",
+                    name: "Review",
+                    color: "#f59e0b",
+                    order: 3
+                },
+                {
+                    id: "stage-4",
+                    name: "Published",
+                    color: "#10b981",
+                    order: 4
+                }
+            ]
+        },
+        health: {
+            overall: "excellent",
+            schedule: "on-track",
+            budget: "on-budget",
+            scope: "on-scope",
+            teamMorale: "high",
+            riskScore: 5,
+            lastUpdated: new Date("2024-10-31")
+        }
+    },
+    {
+        id: "proj-5",
+        name: "Infrastructure Migration to Cloud",
+        description: "Migration of on-premise infrastructure to AWS with focus on scalability, security, and cost optimization.",
+        status: "on-hold",
+        priority: "medium",
+        visibility: "team",
+        color: "#ef4444",
+        icon: "Cloud",
+        startDate: new Date("2024-11-01"),
+        endDate: new Date("2025-06-30"),
+        createdAt: new Date("2024-10-01"),
+        updatedAt: new Date("2024-11-05"),
+        ownerId: "user-6",
+        teamMembers: [
+            "user-6",
+            "user-4",
+            "user-2"
+        ],
+        progress: 8,
+        completedTasks: 3,
+        totalTasks: 37,
+        budget: {
+            total: 200000,
+            spent: 8000,
+            remaining: 192000,
+            currency: "USD",
+            type: "fixed",
+            startDate: new Date("2024-11-01"),
+            endDate: new Date("2025-06-30"),
+            lastUpdated: new Date("2024-11-05"),
+            alertThreshold: 80,
+            isOverBudget: false
+        },
+        tags: [
+            "infrastructure",
+            "cloud",
+            "AWS",
+            "migration"
+        ],
+        settings: {
+            defaultView: "gantt",
+            enableTimeTracking: true,
+            enableBudgetTracking: true,
+            enableClientAccess: false,
+            autoArchiveCompletedTasks: false,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "stage-1",
+                    name: "Planning",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "stage-2",
+                    name: "Setup",
+                    color: "#64748b",
+                    order: 2
+                },
+                {
+                    id: "stage-3",
+                    name: "Migration",
+                    color: "#3b82f6",
+                    order: 3
+                },
+                {
+                    id: "stage-4",
+                    name: "Testing",
+                    color: "#f59e0b",
+                    order: 4
+                },
+                {
+                    id: "stage-5",
+                    name: "Complete",
+                    color: "#10b981",
+                    order: 5
+                }
+            ]
+        },
+        health: {
+            overall: "at-risk",
+            schedule: "at-risk",
+            budget: "on-budget",
+            scope: "on-scope",
+            teamMorale: "medium",
+            riskScore: 55,
+            lastUpdated: new Date("2024-11-05")
+        }
+    }
+];
+const mockTasks = [
+    // E-Commerce Platform Redesign Tasks
+    {
+        id: "task-1",
+        projectId: "proj-1",
+        title: "Design new product listing page",
+        description: "Create responsive design for product listing with advanced filtering and sorting options",
+        status: "completed",
+        priority: "high",
+        assigneeIds: [
+            "user-3"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-10-05"),
+        dueDate: new Date("2024-10-20"),
+        completedAt: new Date("2024-10-18"),
+        createdAt: new Date("2024-10-01"),
+        updatedAt: new Date("2024-10-18"),
+        progress: 100,
+        estimatedHours: 24,
+        actualHours: 22,
+        tags: [
+            "design",
+            "ui",
+            "frontend"
+        ],
+        commentCount: 8,
+        attachmentCount: 3
+    },
+    {
+        id: "task-2",
+        projectId: "proj-1",
+        title: "Implement shopping cart functionality",
+        description: "Build cart system with add/remove items, quantity updates, and price calculations",
+        status: "in-progress",
+        priority: "high",
+        assigneeIds: [
+            "user-2"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-10-15"),
+        dueDate: new Date("2024-11-15"),
+        createdAt: new Date("2024-10-10"),
+        updatedAt: new Date("2024-11-09"),
+        progress: 70,
+        estimatedHours: 40,
+        actualHours: 28,
+        tags: [
+            "development",
+            "frontend",
+            "feature"
+        ],
+        commentCount: 12,
+        attachmentCount: 1,
+        dependencies: [
+            {
+                taskId: "task-1",
+                type: "blocked-by"
+            }
+        ]
+    },
+    {
+        id: "task-3",
+        projectId: "proj-1",
+        title: "Setup payment gateway integration",
+        description: "Integrate Stripe for payment processing with support for multiple payment methods",
+        status: "in-review",
+        priority: "urgent",
+        assigneeIds: [
+            "user-2",
+            "user-4"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-10-20"),
+        dueDate: new Date("2024-11-10"),
+        createdAt: new Date("2024-10-15"),
+        updatedAt: new Date("2024-11-08"),
+        progress: 90,
+        estimatedHours: 32,
+        actualHours: 35,
+        tags: [
+            "development",
+            "backend",
+            "payments"
+        ],
+        commentCount: 15,
+        attachmentCount: 2
+    },
+    {
+        id: "task-4",
+        projectId: "proj-1",
+        title: "Mobile checkout flow optimization",
+        description: "Optimize checkout process for mobile devices with one-tap payment options",
+        status: "todo",
+        priority: "high",
+        assigneeIds: [
+            "user-3"
+        ],
+        reporterId: "user-1",
+        dueDate: new Date("2024-11-25"),
+        createdAt: new Date("2024-10-25"),
+        updatedAt: new Date("2024-10-25"),
+        progress: 0,
+        estimatedHours: 20,
+        tags: [
+            "design",
+            "mobile",
+            "ux"
+        ],
+        commentCount: 3,
+        attachmentCount: 0
+    },
+    {
+        id: "task-5",
+        projectId: "proj-1",
+        title: "Performance testing and optimization",
+        description: "Conduct load testing and optimize page load times for better user experience",
+        status: "todo",
+        priority: "medium",
+        assigneeIds: [
+            "user-5"
+        ],
+        reporterId: "user-1",
+        dueDate: new Date("2024-12-15"),
+        createdAt: new Date("2024-11-01"),
+        updatedAt: new Date("2024-11-01"),
+        progress: 0,
+        estimatedHours: 30,
+        tags: [
+            "testing",
+            "performance",
+            "qa"
+        ],
+        commentCount: 1,
+        attachmentCount: 0
+    },
+    // AI Analytics Dashboard Tasks
+    {
+        id: "task-6",
+        projectId: "proj-2",
+        title: "Design data visualization components",
+        description: "Create reusable chart components for various data types and metrics",
+        status: "completed",
+        priority: "high",
+        assigneeIds: [
+            "user-3"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-09-05"),
+        dueDate: new Date("2024-09-20"),
+        completedAt: new Date("2024-09-19"),
+        createdAt: new Date("2024-09-01"),
+        updatedAt: new Date("2024-09-19"),
+        progress: 100,
+        estimatedHours: 30,
+        actualHours: 28,
+        tags: [
+            "design",
+            "charts",
+            "ui"
+        ],
+        commentCount: 10,
+        attachmentCount: 5
+    },
+    {
+        id: "task-7",
+        projectId: "proj-2",
+        title: "Implement ML prediction models",
+        description: "Develop and train machine learning models for predictive analytics",
+        status: "in-progress",
+        priority: "urgent",
+        assigneeIds: [
+            "user-7"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-09-15"),
+        dueDate: new Date("2024-11-30"),
+        createdAt: new Date("2024-09-10"),
+        updatedAt: new Date("2024-11-10"),
+        progress: 75,
+        estimatedHours: 80,
+        actualHours: 62,
+        tags: [
+            "ai",
+            "ml",
+            "backend"
+        ],
+        commentCount: 18,
+        attachmentCount: 4
+    },
+    {
+        id: "task-8",
+        projectId: "proj-2",
+        title: "Real-time data streaming setup",
+        description: "Configure WebSocket connections for live data updates",
+        status: "completed",
+        priority: "high",
+        assigneeIds: [
+            "user-4"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-10-01"),
+        dueDate: new Date("2024-10-25"),
+        completedAt: new Date("2024-10-24"),
+        createdAt: new Date("2024-09-25"),
+        updatedAt: new Date("2024-10-24"),
+        progress: 100,
+        estimatedHours: 35,
+        actualHours: 38,
+        tags: [
+            "backend",
+            "realtime",
+            "websockets"
+        ],
+        commentCount: 9,
+        attachmentCount: 2
+    },
+    {
+        id: "task-9",
+        projectId: "proj-2",
+        title: "Dashboard customization features",
+        description: "Allow users to create custom dashboard layouts and save preferences",
+        status: "in-progress",
+        priority: "medium",
+        assigneeIds: [
+            "user-2"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-10-20"),
+        dueDate: new Date("2024-11-20"),
+        createdAt: new Date("2024-10-15"),
+        updatedAt: new Date("2024-11-10"),
+        progress: 60,
+        estimatedHours: 28,
+        actualHours: 18,
+        tags: [
+            "frontend",
+            "feature",
+            "ux"
+        ],
+        commentCount: 7,
+        attachmentCount: 1
+    },
+    {
+        id: "task-10",
+        projectId: "proj-2",
+        title: "Export and reporting functionality",
+        description: "Enable data export in multiple formats (PDF, Excel, CSV) with scheduled reports",
+        status: "todo",
+        priority: "medium",
+        assigneeIds: [
+            "user-2"
+        ],
+        reporterId: "user-1",
+        dueDate: new Date("2024-12-10"),
+        createdAt: new Date("2024-11-01"),
+        updatedAt: new Date("2024-11-01"),
+        progress: 0,
+        estimatedHours: 25,
+        tags: [
+            "feature",
+            "export",
+            "reports"
+        ],
+        commentCount: 2,
+        attachmentCount: 0
+    },
+    // Mobile App Development Tasks
+    {
+        id: "task-11",
+        projectId: "proj-3",
+        title: "Define app architecture and tech stack",
+        description: "Research and document technical decisions for mobile app development",
+        status: "completed",
+        priority: "urgent",
+        assigneeIds: [
+            "user-2",
+            "user-6"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-11-01"),
+        dueDate: new Date("2024-11-10"),
+        completedAt: new Date("2024-11-08"),
+        createdAt: new Date("2024-11-01"),
+        updatedAt: new Date("2024-11-08"),
+        progress: 100,
+        estimatedHours: 16,
+        actualHours: 14,
+        tags: [
+            "planning",
+            "architecture"
+        ],
+        commentCount: 22,
+        attachmentCount: 6
+    },
+    {
+        id: "task-12",
+        projectId: "proj-3",
+        title: "Create UI mockups for core screens",
+        description: "Design high-fidelity mockups for main app screens following platform guidelines",
+        status: "in-progress",
+        priority: "high",
+        assigneeIds: [
+            "user-3"
+        ],
+        reporterId: "user-1",
+        startDate: new Date("2024-11-08"),
+        dueDate: new Date("2024-11-30"),
+        createdAt: new Date("2024-11-05"),
+        updatedAt: new Date("2024-11-10"),
+        progress: 45,
+        estimatedHours: 40,
+        actualHours: 18,
+        tags: [
+            "design",
+            "mockups",
+            "ui"
+        ],
+        commentCount: 11,
+        attachmentCount: 8
+    }
+];
+const mockMilestones = [
+    {
+        id: "milestone-1",
+        projectId: "proj-1",
+        name: "Design Phase Complete",
+        description: "All UI/UX designs approved and ready for development",
+        dueDate: new Date("2024-11-15"),
+        completedAt: new Date("2024-11-12"),
+        status: "completed",
+        progress: 100,
+        dependentTasks: [
+            "task-1",
+            "task-4"
+        ],
+        createdAt: new Date("2024-10-01"),
+        updatedAt: new Date("2024-11-12"),
+        createdBy: "user-1"
+    },
+    {
+        id: "milestone-2",
+        projectId: "proj-1",
+        name: "MVP Launch",
+        description: "Minimum viable product released to beta users",
+        dueDate: new Date("2025-01-15"),
+        status: "in-progress",
+        progress: 65,
+        dependentTasks: [
+            "task-2",
+            "task-3"
+        ],
+        createdAt: new Date("2024-10-01"),
+        updatedAt: new Date("2024-11-09"),
+        createdBy: "user-1"
+    },
+    {
+        id: "milestone-3",
+        projectId: "proj-1",
+        name: "Full Production Release",
+        description: "Complete platform launch to all customers",
+        dueDate: new Date("2025-03-31"),
+        status: "upcoming",
+        progress: 0,
+        createdAt: new Date("2024-10-01"),
+        updatedAt: new Date("2024-10-01"),
+        createdBy: "user-1"
+    },
+    {
+        id: "milestone-4",
+        projectId: "proj-2",
+        name: "Alpha Release",
+        description: "Internal testing version with core analytics features",
+        dueDate: new Date("2024-11-30"),
+        status: "in-progress",
+        progress: 85,
+        dependentTasks: [
+            "task-7",
+            "task-8",
+            "task-9"
+        ],
+        createdAt: new Date("2024-09-01"),
+        updatedAt: new Date("2024-11-10"),
+        createdBy: "user-1"
+    },
+    {
+        id: "milestone-5",
+        projectId: "proj-2",
+        name: "AI Models Deployed",
+        description: "All ML models trained, tested, and deployed to production",
+        dueDate: new Date("2025-01-15"),
+        status: "in-progress",
+        progress: 70,
+        dependentTasks: [
+            "task-7"
+        ],
+        createdAt: new Date("2024-09-01"),
+        updatedAt: new Date("2024-11-10"),
+        createdBy: "user-1"
+    }
+];
+const mockTimeEntries = [
+    {
+        id: "time-1",
+        taskId: "task-2",
+        projectId: "proj-1",
+        userId: "user-2",
+        type: "task",
+        startTime: new Date("2024-11-09T09:00:00"),
+        endTime: new Date("2024-11-09T12:30:00"),
+        duration: 210,
+        description: "Implemented cart state management and item operations",
+        billable: true,
+        rate: 150,
+        createdAt: new Date("2024-11-09T09:00:00"),
+        updatedAt: new Date("2024-11-09T12:30:00")
+    },
+    {
+        id: "time-2",
+        taskId: "task-2",
+        projectId: "proj-1",
+        userId: "user-2",
+        type: "task",
+        startTime: new Date("2024-11-09T14:00:00"),
+        endTime: new Date("2024-11-09T17:00:00"),
+        duration: 180,
+        description: "Added cart persistence and sync functionality",
+        billable: true,
+        rate: 150,
+        createdAt: new Date("2024-11-09T14:00:00"),
+        updatedAt: new Date("2024-11-09T17:00:00")
+    },
+    {
+        id: "time-3",
+        taskId: "task-7",
+        projectId: "proj-2",
+        userId: "user-7",
+        type: "task",
+        startTime: new Date("2024-11-10T10:00:00"),
+        endTime: new Date("2024-11-10T13:00:00"),
+        duration: 180,
+        description: "Training and validating prediction models",
+        billable: true,
+        rate: 160,
+        createdAt: new Date("2024-11-10T10:00:00"),
+        updatedAt: new Date("2024-11-10T13:00:00")
+    },
+    {
+        id: "time-4",
+        taskId: "task-3",
+        projectId: "proj-1",
+        userId: "user-4",
+        type: "task",
+        startTime: new Date("2024-11-08T09:30:00"),
+        endTime: new Date("2024-11-08T12:00:00"),
+        duration: 150,
+        description: "Backend API integration for payment processing",
+        billable: true,
+        rate: 140,
+        createdAt: new Date("2024-11-08T09:30:00"),
+        updatedAt: new Date("2024-11-08T12:00:00")
+    }
+];
+const mockActivities = [
+    {
+        id: "activity-1",
+        projectId: "proj-1",
+        type: "task_completed",
+        userId: "user-3",
+        timestamp: new Date("2024-11-12T15:30:00"),
+        description: "completed task 'Design new product listing page'",
+        taskId: "task-1"
+    },
+    {
+        id: "activity-2",
+        projectId: "proj-1",
+        type: "comment_added",
+        userId: "user-2",
+        timestamp: new Date("2024-11-09T16:45:00"),
+        description: "added a comment on 'Implement shopping cart functionality'",
+        taskId: "task-2"
+    },
+    {
+        id: "activity-3",
+        projectId: "proj-1",
+        type: "task_updated",
+        userId: "user-2",
+        timestamp: new Date("2024-11-09T14:20:00"),
+        description: "updated progress on 'Implement shopping cart functionality' to 70%",
+        taskId: "task-2"
+    },
+    {
+        id: "activity-4",
+        projectId: "proj-2",
+        type: "milestone_reached",
+        userId: "user-1",
+        timestamp: new Date("2024-11-10T11:00:00"),
+        description: "reached milestone 'Alpha Release' - 85% complete",
+        metadata: {
+            milestoneId: "milestone-4"
+        }
+    },
+    {
+        id: "activity-5",
+        projectId: "proj-1",
+        type: "member_added",
+        userId: "user-1",
+        timestamp: new Date("2024-11-05T09:15:00"),
+        description: "added Elena Rodriguez to the project",
+        metadata: {
+            addedMemberId: "user-3"
+        }
+    },
+    {
+        id: "activity-6",
+        projectId: "proj-2",
+        type: "file_uploaded",
+        userId: "user-7",
+        timestamp: new Date("2024-11-08T13:30:00"),
+        description: "uploaded 'ML_Model_Performance_Report.pdf'",
+        documentId: "doc-3"
+    },
+    {
+        id: "activity-7",
+        projectId: "proj-1",
+        type: "status_changed",
+        userId: "user-2",
+        timestamp: new Date("2024-11-08T10:00:00"),
+        description: "moved 'Setup payment gateway integration' to In Review",
+        taskId: "task-3"
+    },
+    {
+        id: "activity-8",
+        projectId: "proj-3",
+        type: "task_created",
+        userId: "user-1",
+        timestamp: new Date("2024-11-05T14:00:00"),
+        description: "created task 'Create UI mockups for core screens'",
+        taskId: "task-12"
+    }
+];
+const mockComments = [
+    {
+        id: "comment-1",
+        projectId: "proj-1",
+        taskId: "task-2",
+        content: "Great progress on the cart! The state management looks solid. Let's make sure we handle edge cases like empty cart and max quantity limits.",
+        authorId: "user-1",
+        createdAt: new Date("2024-11-09T16:45:00"),
+        reactions: [
+            {
+                emoji: "👍",
+                userId: "user-2",
+                createdAt: new Date("2024-11-09T16:50:00")
+            },
+            {
+                emoji: "🎯",
+                userId: "user-3",
+                createdAt: new Date("2024-11-09T17:00:00")
+            }
+        ]
+    },
+    {
+        id: "comment-2",
+        projectId: "proj-1",
+        taskId: "task-2",
+        parentId: "comment-1",
+        content: "Absolutely! I've added validation for both cases. Also implementing cart item limit warnings.",
+        authorId: "user-2",
+        mentions: [
+            "user-1"
+        ],
+        createdAt: new Date("2024-11-09T17:15:00")
+    },
+    {
+        id: "comment-3",
+        projectId: "proj-1",
+        taskId: "task-3",
+        content: "Payment integration is looking good. We need to test all payment methods before moving to production. @user-5 can you add this to your testing queue?",
+        authorId: "user-1",
+        mentions: [
+            "user-5"
+        ],
+        createdAt: new Date("2024-11-08T14:30:00"),
+        reactions: [
+            {
+                emoji: "✅",
+                userId: "user-5",
+                createdAt: new Date("2024-11-08T15:00:00")
+            }
+        ]
+    },
+    {
+        id: "comment-4",
+        projectId: "proj-2",
+        taskId: "task-7",
+        content: "Model accuracy has improved to 94.2% after the latest training run. Should we proceed with deployment?",
+        authorId: "user-7",
+        createdAt: new Date("2024-11-10T11:30:00"),
+        reactions: [
+            {
+                emoji: "🚀",
+                userId: "user-1",
+                createdAt: new Date("2024-11-10T12:00:00")
+            },
+            {
+                emoji: "🎉",
+                userId: "user-2",
+                createdAt: new Date("2024-11-10T12:15:00")
+            }
+        ]
+    },
+    {
+        id: "comment-5",
+        projectId: "proj-2",
+        taskId: "task-7",
+        parentId: "comment-4",
+        content: "Excellent work! Yes, let's deploy to staging first for integration testing. @user-4 can you help with the deployment setup?",
+        authorId: "user-1",
+        mentions: [
+            "user-4"
+        ],
+        createdAt: new Date("2024-11-10T12:00:00")
+    }
+];
+const mockProjectAnalytics = {
+    "proj-1": {
+        projectId: "proj-1",
+        period: {
+            start: new Date("2024-10-01"),
+            end: new Date("2024-11-10")
+        },
+        tasksCompleted: 42,
+        tasksInProgress: 8,
+        tasksOverdue: 2,
+        completionRate: 67,
+        velocityTrend: [
+            5,
+            7,
+            8,
+            6,
+            9,
+            7
+        ],
+        totalTimeLogged: 856,
+        averageTaskDuration: 20.4,
+        timeByCategory: {
+            "Development": 520,
+            "Design": 186,
+            "Testing": 95,
+            "Meetings": 55
+        },
+        budgetUtilization: 58,
+        costPerTask: 3452,
+        projectedOverage: 0,
+        teamUtilization: 87.5,
+        memberContributions: [
+            {
+                memberId: "user-1",
+                tasksCompleted: 8,
+                hoursLogged: 120,
+                commentsPosted: 45,
+                filesUploaded: 12
+            },
+            {
+                memberId: "user-2",
+                tasksCompleted: 18,
+                hoursLogged: 342,
+                commentsPosted: 67,
+                filesUploaded: 8
+            },
+            {
+                memberId: "user-3",
+                tasksCompleted: 12,
+                hoursLogged: 248,
+                commentsPosted: 34,
+                filesUploaded: 28
+            },
+            {
+                memberId: "user-5",
+                tasksCompleted: 4,
+                hoursLogged: 146,
+                commentsPosted: 22,
+                filesUploaded: 15
+            }
+        ],
+        taskRevisionRate: 12,
+        onTimeDeliveryRate: 88,
+        predictedCompletion: new Date("2025-03-25"),
+        riskFactors: [
+            {
+                type: "Resource Availability",
+                level: "low",
+                description: "One team member on vacation next month",
+                impact: "May cause minor delays in design reviews",
+                mitigation: "Assign backup reviewer",
+                probability: 30
+            },
+            {
+                type: "Technical Complexity",
+                level: "medium",
+                description: "Payment integration complexity higher than estimated",
+                impact: "Could delay MVP by 1-2 weeks",
+                mitigation: "Add additional developer to payment team",
+                probability: 45
+            }
+        ],
+        recommendations: [
+            "Consider adding one more QA resource for final testing phase",
+            "Schedule design review sessions earlier to avoid bottlenecks",
+            "Frontend development is ahead of schedule - consider starting mobile optimization early"
+        ]
+    },
+    "proj-2": {
+        projectId: "proj-2",
+        period: {
+            start: new Date("2024-09-01"),
+            end: new Date("2024-11-10")
+        },
+        tasksCompleted: 56,
+        tasksInProgress: 12,
+        tasksOverdue: 1,
+        completionRate: 78,
+        velocityTrend: [
+            6,
+            8,
+            9,
+            11,
+            10,
+            12
+        ],
+        totalTimeLogged: 1245,
+        averageTaskDuration: 22.2,
+        timeByCategory: {
+            "Development": 680,
+            "ML/AI": 385,
+            "Design": 125,
+            "Testing": 55
+        },
+        budgetUtilization: 69,
+        costPerTask: 2232,
+        teamUtilization: 92,
+        memberContributions: [
+            {
+                memberId: "user-1",
+                tasksCompleted: 10,
+                hoursLogged: 145,
+                commentsPosted: 78,
+                filesUploaded: 18
+            },
+            {
+                memberId: "user-2",
+                tasksCompleted: 22,
+                hoursLogged: 412,
+                commentsPosted: 92,
+                filesUploaded: 14
+            },
+            {
+                memberId: "user-4",
+                tasksCompleted: 14,
+                hoursLogged: 318,
+                commentsPosted: 56,
+                filesUploaded: 11
+            },
+            {
+                memberId: "user-7",
+                tasksCompleted: 10,
+                hoursLogged: 370,
+                commentsPosted: 48,
+                filesUploaded: 22
+            }
+        ],
+        taskRevisionRate: 8,
+        onTimeDeliveryRate: 94,
+        predictedCompletion: new Date("2025-02-20"),
+        riskFactors: [
+            {
+                type: "Performance",
+                level: "low",
+                description: "Dashboard load time with large datasets",
+                impact: "User experience degradation",
+                mitigation: "Implement data pagination and caching",
+                probability: 25
+            }
+        ],
+        recommendations: [
+            "Project is ahead of schedule - consider adding advanced features",
+            "ML model performance is excellent - document the process for future projects",
+            "Team velocity is increasing - maintain current sprint structure"
+        ]
+    }
+};
+const mockAIInsights = [
+    {
+        id: "insight-1",
+        projectId: "proj-1",
+        type: "prediction",
+        category: "timeline",
+        title: "Project on Track for Early Completion",
+        description: "Based on current velocity, the project is likely to complete 6 days ahead of schedule. Consider allocating resources to additional features or moving the release date forward.",
+        confidence: 87,
+        actionable: true,
+        suggestedActions: [
+            "Review feature backlog for quick wins",
+            "Start planning post-launch improvements",
+            "Consider early beta release"
+        ],
+        generatedAt: new Date("2024-11-10T08:00:00")
+    },
+    {
+        id: "insight-2",
+        projectId: "proj-1",
+        type: "warning",
+        category: "resources",
+        title: "Potential QA Bottleneck Detected",
+        description: "Testing tasks are accumulating faster than they're being completed. QA team utilization is at 95%, which may cause delays in the next sprint.",
+        confidence: 78,
+        actionable: true,
+        suggestedActions: [
+            "Add temporary QA contractor",
+            "Enable developers to write more unit tests",
+            "Prioritize automated testing setup"
+        ],
+        generatedAt: new Date("2024-11-09T14:00:00")
+    },
+    {
+        id: "insight-3",
+        projectId: "proj-2",
+        type: "recommendation",
+        category: "quality",
+        title: "Code Review Coverage Excellent",
+        description: "All code changes are being reviewed within 4 hours on average. This is contributing to the low revision rate and high quality metrics.",
+        confidence: 92,
+        actionable: false,
+        generatedAt: new Date("2024-11-10T09:00:00")
+    },
+    {
+        id: "insight-4",
+        projectId: "proj-2",
+        type: "suggestion",
+        category: "budget",
+        title: "Budget Optimization Opportunity",
+        description: "Current spending rate suggests you'll finish under budget by approximately $15,000. Consider investing in additional infrastructure or tooling.",
+        confidence: 81,
+        actionable: true,
+        suggestedActions: [
+            "Upgrade monitoring tools",
+            "Add performance optimization sprint",
+            "Invest in team training/certifications"
+        ],
+        generatedAt: new Date("2024-11-08T10:00:00")
+    },
+    {
+        id: "insight-5",
+        projectId: "proj-5",
+        type: "warning",
+        category: "risk",
+        title: "Project on Hold - Resource Reallocation Needed",
+        description: "This project has been on hold for 5 days. Consider reallocating team members to active projects or addressing the blockers to resume work.",
+        confidence: 95,
+        actionable: true,
+        suggestedActions: [
+            "Schedule stakeholder meeting to resolve blockers",
+            "Temporarily assign team to other projects",
+            "Update project timeline and communicate to stakeholders"
+        ],
+        generatedAt: new Date("2024-11-10T07:00:00")
+    }
+];
+const mockNotifications = [
+    {
+        id: "notif-1",
+        userId: "user-1",
+        type: "task_completed",
+        title: "Task Completed",
+        message: "Elena Rodriguez completed 'Design new product listing page'",
+        projectId: "proj-1",
+        taskId: "task-1",
+        read: false,
+        createdAt: new Date("2024-11-12T15:30:00"),
+        priority: "medium",
+        actionUrl: "/projects/proj-1/tasks/task-1"
+    },
+    {
+        id: "notif-2",
+        userId: "user-1",
+        type: "comment_added",
+        title: "New Comment",
+        message: "Marcus Johnson replied to your comment on 'Implement shopping cart functionality'",
+        projectId: "proj-1",
+        taskId: "task-2",
+        read: false,
+        createdAt: new Date("2024-11-09T17:15:00"),
+        priority: "low",
+        actionUrl: "/projects/proj-1/tasks/task-2#comment-2"
+    },
+    {
+        id: "notif-3",
+        userId: "user-5",
+        type: "task_updated",
+        title: "You were mentioned",
+        message: "Sarah Chen mentioned you in 'Setup payment gateway integration'",
+        projectId: "proj-1",
+        taskId: "task-3",
+        read: true,
+        readAt: new Date("2024-11-08T15:00:00"),
+        createdAt: new Date("2024-11-08T14:30:00"),
+        priority: "high",
+        actionUrl: "/projects/proj-1/tasks/task-3#comment-3"
+    },
+    {
+        id: "notif-4",
+        userId: "user-1",
+        type: "milestone_reached",
+        title: "Milestone Progress",
+        message: "Alpha Release milestone is now 85% complete",
+        projectId: "proj-2",
+        read: false,
+        createdAt: new Date("2024-11-10T11:00:00"),
+        priority: "medium",
+        actionUrl: "/projects/proj-2/milestones/milestone-4"
+    },
+    {
+        id: "notif-5",
+        userId: "user-1",
+        type: "project_updated",
+        title: "Budget Alert",
+        message: "E-Commerce Platform Redesign has reached 58% of allocated budget",
+        projectId: "proj-1",
+        read: true,
+        readAt: new Date("2024-11-09T10:00:00"),
+        createdAt: new Date("2024-11-09T09:00:00"),
+        priority: "high",
+        actionUrl: "/projects/proj-1/budget"
+    }
+];
+const mockProjectTemplates = [
+    {
+        id: "template-1",
+        name: "Software Development Project",
+        description: "Complete template for software development projects with standard phases and tasks",
+        category: "Engineering",
+        icon: "Code",
+        color: "#3b82f6",
+        defaultSettings: {
+            defaultView: "board",
+            enableTimeTracking: true,
+            enableBudgetTracking: true,
+            enableClientAccess: false,
+            autoArchiveCompletedTasks: true,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "1",
+                    name: "Backlog",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "2",
+                    name: "Ready",
+                    color: "#64748b",
+                    order: 2
+                },
+                {
+                    id: "3",
+                    name: "In Development",
+                    color: "#3b82f6",
+                    order: 3
+                },
+                {
+                    id: "4",
+                    name: "Code Review",
+                    color: "#f59e0b",
+                    order: 4
+                },
+                {
+                    id: "5",
+                    name: "Testing",
+                    color: "#ec4899",
+                    order: 5
+                },
+                {
+                    id: "6",
+                    name: "Done",
+                    color: "#10b981",
+                    order: 6
+                }
+            ]
+        },
+        defaultTasks: [
+            {
+                title: "Requirements gathering and documentation",
+                priority: "high",
+                estimatedHours: 16
+            },
+            {
+                title: "Technical architecture design",
+                priority: "high",
+                estimatedHours: 24,
+                dependencies: [
+                    0
+                ]
+            },
+            {
+                title: "Database schema design",
+                priority: "high",
+                estimatedHours: 12,
+                dependencies: [
+                    1
+                ]
+            },
+            {
+                title: "API development",
+                priority: "high",
+                estimatedHours: 80,
+                dependencies: [
+                    2
+                ]
+            },
+            {
+                title: "Frontend development",
+                priority: "high",
+                estimatedHours: 120,
+                dependencies: [
+                    3
+                ]
+            },
+            {
+                title: "Unit testing",
+                priority: "medium",
+                estimatedHours: 40,
+                dependencies: [
+                    4
+                ]
+            },
+            {
+                title: "Integration testing",
+                priority: "medium",
+                estimatedHours: 32,
+                dependencies: [
+                    5
+                ]
+            },
+            {
+                title: "Deployment and release",
+                priority: "high",
+                estimatedHours: 16,
+                dependencies: [
+                    6
+                ]
+            }
+        ],
+        defaultMilestones: [
+            {
+                name: "Requirements Complete",
+                daysFromStart: 7
+            },
+            {
+                name: "Design Phase Complete",
+                daysFromStart: 21
+            },
+            {
+                name: "Development Complete",
+                daysFromStart: 75
+            },
+            {
+                name: "Testing Complete",
+                daysFromStart: 90
+            },
+            {
+                name: "Production Release",
+                daysFromStart: 100
+            }
+        ],
+        createdBy: "user-1",
+        createdAt: new Date("2024-01-15"),
+        updatedAt: new Date("2024-08-20"),
+        usageCount: 24,
+        isPublic: true,
+        tags: [
+            "software",
+            "development",
+            "agile"
+        ]
+    },
+    {
+        id: "template-2",
+        name: "Marketing Campaign",
+        description: "Template for planning and executing marketing campaigns across multiple channels",
+        category: "Marketing",
+        icon: "Megaphone",
+        color: "#f59e0b",
+        defaultSettings: {
+            defaultView: "calendar",
+            enableTimeTracking: false,
+            enableBudgetTracking: true,
+            enableClientAccess: true,
+            autoArchiveCompletedTasks: true,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "1",
+                    name: "Planning",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "2",
+                    name: "Content Creation",
+                    color: "#3b82f6",
+                    order: 2
+                },
+                {
+                    id: "3",
+                    name: "Review",
+                    color: "#f59e0b",
+                    order: 3
+                },
+                {
+                    id: "4",
+                    name: "Published",
+                    color: "#10b981",
+                    order: 4
+                }
+            ]
+        },
+        defaultTasks: [
+            {
+                title: "Define campaign goals and KPIs",
+                priority: "high",
+                estimatedHours: 8
+            },
+            {
+                title: "Identify target audience",
+                priority: "high",
+                estimatedHours: 6
+            },
+            {
+                title: "Create content calendar",
+                priority: "high",
+                estimatedHours: 10,
+                dependencies: [
+                    0,
+                    1
+                ]
+            },
+            {
+                title: "Design creative assets",
+                priority: "high",
+                estimatedHours: 40,
+                dependencies: [
+                    2
+                ]
+            },
+            {
+                title: "Write copy and content",
+                priority: "high",
+                estimatedHours: 30,
+                dependencies: [
+                    2
+                ]
+            },
+            {
+                title: "Setup tracking and analytics",
+                priority: "medium",
+                estimatedHours: 8
+            },
+            {
+                title: "Launch campaign",
+                priority: "high",
+                estimatedHours: 4,
+                dependencies: [
+                    3,
+                    4,
+                    5
+                ]
+            },
+            {
+                title: "Monitor and optimize",
+                priority: "medium",
+                estimatedHours: 20,
+                dependencies: [
+                    6
+                ]
+            }
+        ],
+        defaultMilestones: [
+            {
+                name: "Campaign Strategy Approved",
+                daysFromStart: 7
+            },
+            {
+                name: "Content Created",
+                daysFromStart: 21
+            },
+            {
+                name: "Campaign Launch",
+                daysFromStart: 30
+            },
+            {
+                name: "Campaign Complete",
+                daysFromStart: 90
+            }
+        ],
+        createdBy: "user-8",
+        createdAt: new Date("2024-03-10"),
+        updatedAt: new Date("2024-09-15"),
+        usageCount: 18,
+        isPublic: true,
+        tags: [
+            "marketing",
+            "campaign",
+            "content"
+        ]
+    },
+    {
+        id: "template-3",
+        name: "Product Launch",
+        description: "Comprehensive template for coordinating product launches across teams",
+        category: "Product",
+        icon: "Rocket",
+        color: "#8b5cf6",
+        defaultSettings: {
+            defaultView: "gantt",
+            enableTimeTracking: true,
+            enableBudgetTracking: true,
+            enableClientAccess: false,
+            autoArchiveCompletedTasks: false,
+            notifications: {
+                emailNotifications: true,
+                slackNotifications: true,
+                taskAssignments: true,
+                statusChanges: true,
+                comments: true,
+                deadlines: true,
+                budgetAlerts: true
+            },
+            workflowStages: [
+                {
+                    id: "1",
+                    name: "Planning",
+                    color: "#94a3b8",
+                    order: 1
+                },
+                {
+                    id: "2",
+                    name: "In Progress",
+                    color: "#3b82f6",
+                    order: 2
+                },
+                {
+                    id: "3",
+                    name: "Review",
+                    color: "#f59e0b",
+                    order: 3
+                },
+                {
+                    id: "4",
+                    name: "Complete",
+                    color: "#10b981",
+                    order: 4
+                }
+            ]
+        },
+        defaultTasks: [
+            {
+                title: "Define product positioning",
+                priority: "urgent",
+                estimatedHours: 16,
+                assignToRole: "Product Manager"
+            },
+            {
+                title: "Create go-to-market strategy",
+                priority: "urgent",
+                estimatedHours: 20,
+                dependencies: [
+                    0
+                ]
+            },
+            {
+                title: "Prepare marketing materials",
+                priority: "high",
+                estimatedHours: 60,
+                assignToRole: "Marketing Manager",
+                dependencies: [
+                    1
+                ]
+            },
+            {
+                title: "Sales enablement and training",
+                priority: "high",
+                estimatedHours: 24,
+                dependencies: [
+                    1
+                ]
+            },
+            {
+                title: "Customer documentation",
+                priority: "high",
+                estimatedHours: 40
+            },
+            {
+                title: "Beta testing program",
+                priority: "high",
+                estimatedHours: 80
+            },
+            {
+                title: "PR and media outreach",
+                priority: "medium",
+                estimatedHours: 30,
+                dependencies: [
+                    2
+                ]
+            },
+            {
+                title: "Launch event planning",
+                priority: "medium",
+                estimatedHours: 50,
+                dependencies: [
+                    2
+                ]
+            }
+        ],
+        defaultMilestones: [
+            {
+                name: "Strategy Finalized",
+                daysFromStart: 14
+            },
+            {
+                name: "Beta Launch",
+                daysFromStart: 45
+            },
+            {
+                name: "Public Launch",
+                daysFromStart: 90
+            }
+        ],
+        createdBy: "user-1",
+        createdAt: new Date("2024-02-20"),
+        updatedAt: new Date("2024-10-05"),
+        usageCount: 12,
+        isPublic: true,
+        tags: [
+            "product",
+            "launch",
+            "gtm"
+        ]
+    }
+];
+const mockWorkflows = [
+    {
+        id: "workflow-1",
+        projectId: "proj-1",
+        name: "Auto-assign QA on code review completion",
+        description: "Automatically assigns QA engineer when a task moves to 'In Review' status",
+        enabled: true,
+        trigger: "status_changed",
+        conditions: [
+            {
+                field: "status",
+                operator: "equals",
+                value: "in-review"
+            }
+        ],
+        actions: [
+            {
+                type: "assign_task",
+                config: {
+                    assigneeId: "user-5"
+                }
+            },
+            {
+                type: "send_notification",
+                config: {
+                    recipientId: "user-5",
+                    message: "New task ready for QA review"
+                }
+            }
+        ],
+        executionCount: 23,
+        lastExecuted: new Date("2024-11-08T10:00:00"),
+        createdAt: new Date("2024-10-01"),
+        createdBy: "user-1"
+    },
+    {
+        id: "workflow-2",
+        projectId: "proj-1",
+        name: "Budget threshold alert",
+        description: "Send alert to project owner when budget reaches 80%",
+        enabled: true,
+        trigger: "budget_threshold",
+        conditions: [
+            {
+                field: "budgetUtilization",
+                operator: "greater-than",
+                value: 80
+            }
+        ],
+        actions: [
+            {
+                type: "send_email",
+                config: {
+                    recipientId: "user-1",
+                    subject: "Budget Alert: 80% Threshold Reached",
+                    template: "budget-alert"
+                }
+            },
+            {
+                type: "post_comment",
+                config: {
+                    target: "project",
+                    message: "Budget has reached 80% utilization. Please review spending."
+                }
+            }
+        ],
+        executionCount: 0,
+        createdAt: new Date("2024-10-01"),
+        createdBy: "user-1"
+    },
+    {
+        id: "workflow-3",
+        projectId: "proj-2",
+        name: "Deadline reminder",
+        description: "Send reminder 2 days before task deadline",
+        enabled: true,
+        trigger: "deadline_approaching",
+        actions: [
+            {
+                type: "send_notification",
+                config: {
+                    recipientType: "assignees",
+                    message: "Task deadline in 2 days"
+                }
+            }
+        ],
+        executionCount: 47,
+        lastExecuted: new Date("2024-11-08T08:00:00"),
+        createdAt: new Date("2024-09-01"),
+        createdBy: "user-1"
+    }
+];
+const mockSavedViews = [
+    {
+        id: "view-1",
+        name: "My Active Tasks",
+        type: "task",
+        filters: {
+            status: [
+                "todo",
+                "in-progress"
+            ],
+            assignees: [
+                "user-1"
+            ]
+        },
+        sortBy: "dueDate",
+        sortOrder: "asc",
+        isDefault: true,
+        createdBy: "user-1",
+        createdAt: new Date("2024-10-01")
+    },
+    {
+        id: "view-2",
+        name: "High Priority Tasks",
+        type: "task",
+        filters: {
+            priority: [
+                "high",
+                "urgent"
+            ],
+            status: [
+                "todo",
+                "in-progress",
+                "in-review"
+            ]
+        },
+        sortBy: "priority",
+        sortOrder: "desc",
+        createdBy: "user-1",
+        createdAt: new Date("2024-10-05")
+    },
+    {
+        id: "view-3",
+        name: "Active Projects",
+        type: "project",
+        filters: {
+            status: [
+                "active"
+            ]
+        },
+        sortBy: "updatedAt",
+        sortOrder: "desc",
+        createdBy: "user-1",
+        createdAt: new Date("2024-09-15")
+    },
+    {
+        id: "view-4",
+        name: "Overdue Tasks",
+        type: "task",
+        filters: {
+            isOverdue: true,
+            status: [
+                "todo",
+                "in-progress"
+            ]
+        },
+        sortBy: "dueDate",
+        sortOrder: "asc",
+        createdBy: "user-1",
+        createdAt: new Date("2024-10-20")
+    }
+];
+function getProjectById(id) {
+    return mockProjects.find((p)=>p.id === id);
+}
+function getTasksByProjectId(projectId) {
+    return mockTasks.filter((t)=>t.projectId === projectId);
+}
+function getMilestonesByProjectId(projectId) {
+    return mockMilestones.filter((m)=>m.projectId === projectId);
+}
+function getActivitiesByProjectId(projectId) {
+    return mockActivities.filter((a)=>a.projectId === projectId);
+}
+function getCommentsByTaskId(taskId) {
+    return mockComments.filter((c)=>c.taskId === taskId);
+}
+function getTeamMemberById(id) {
+    return mockTeamMembers.find((m)=>m.id === id);
+}
+function getNotificationsByUserId(userId) {
+    return mockNotifications.filter((n)=>n.userId === userId);
+}
+function getAIInsightsByProjectId(projectId) {
+    return mockAIInsights.filter((i)=>i.projectId === projectId);
+}
+function getWorkflowsByProjectId(projectId) {
+    return mockWorkflows.filter((w)=>w.projectId === projectId);
+}
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/Desktop/STHASI-T3/STHASI/src/lib/mock-data.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "initialMessages",
+    ()=>initialMessages,
+    "mockReasoning",
+    ()=>mockReasoning,
+    "mockResponses",
+    ()=>mockResponses,
+    "mockSources",
+    ()=>mockSources,
+    "mockTools",
+    ()=>mockTools,
+    "suggestions",
+    ()=>suggestions
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/nanoid/index.browser.js [app-client] (ecmascript) <locals>");
+;
+const mockSources = [
+    {
+        href: "https://web.dev/articles/vitals",
+        title: "Web Vitals - Essential metrics for a healthy site"
+    },
+    {
+        href: "https://react.dev/learn",
+        title: "React Documentation - Learn React"
+    },
+    {
+        href: "https://developer.mozilla.org/en-US/docs/Web/Performance",
+        title: "MDN Web Performance"
+    }
+];
+const mockReasoning = {
+    content: `First, I need to understand what aspects of web development the user is interested in.\n\nGiven the broad nature of the question, I should cover multiple important areas: performance, security, UX, and development practices.\n\nI'll structure the response with clear headings and bullet points for readability.\n\nEach section should be actionable and provide concrete examples rather than abstract concepts.`,
+    duration: 2340
+};
+const mockTools = [
+    {
+        name: "web_search",
+        description: "Search the web for current best practices",
+        status: "completed",
+        parameters: {
+            query: "modern web development best practices 2025"
+        },
+        result: "Found 5 relevant articles from authoritative sources"
+    },
+    {
+        name: "code_analyzer",
+        description: "Analyze code patterns and suggest improvements",
+        status: "completed",
+        parameters: {
+            language: "typescript",
+            pattern: "react-hooks"
+        },
+        result: "Identified 3 optimization opportunities"
+    }
+];
+const initialMessages = [
+    {
+        key: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["nanoid"])(),
+        from: "user",
+        versions: [
+            {
+                id: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["nanoid"])(),
+                content: "What are the best practices for building modern web applications?"
+            },
+            {
+                id: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["nanoid"])(),
+                content: "Can you explain modern web development best practices?"
+            }
+        ]
+    },
+    {
+        key: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["nanoid"])(),
+        from: "assistant",
+        versions: [
+            {
+                id: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["nanoid"])(),
+                content: `When building modern web applications, here are some key best practices to follow:
+
+## Performance
+- **Code Splitting**: Load only what you need when you need it
+- **Image Optimization**: Use modern formats like WebP and lazy loading
+- **Caching Strategies**: Implement proper HTTP caching and service workers
+
+## Security
+- **HTTPS Everywhere**: Always use SSL/TLS
+- **Input Validation**: Never trust user input
+- **CORS Configuration**: Properly configure cross-origin requests
+
+## User Experience
+- **Responsive Design**: Mobile-first approach
+- **Accessibility**: Follow WCAG guidelines
+- **Loading States**: Always show feedback to users
+
+## Development
+- **TypeScript**: Type safety prevents bugs
+- **Testing**: Unit, integration, and E2E tests
+- **Version Control**: Use Git with meaningful commits
+
+Would you like me to dive deeper into any of these areas?`
+            },
+            {
+                id: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$nanoid$2f$index$2e$browser$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["nanoid"])(),
+                content: `Here are the essential best practices for modern web development:
+
+### 🚀 Performance First
+Optimize your bundle size, use lazy loading, and implement proper caching strategies. Every millisecond counts!
+
+### 🔒 Security Matters
+Always use HTTPS, validate inputs, and keep dependencies updated. Security should never be an afterthought.
+
+### 💡 Developer Experience
+Use TypeScript for type safety, write comprehensive tests, and maintain clean, documented code.
+
+### 🎨 User-Centric Design
+Responsive layouts, accessibility, and intuitive interfaces should be at the core of every project.
+
+What specific area would you like to explore?`
+            }
+        ],
+        sources: mockSources,
+        reasoning: mockReasoning,
+        tools: mockTools
+    }
+];
+const mockResponses = [
+    "That's a great question! Modern web development has evolved significantly. The key is to focus on user experience while maintaining code quality and performance. Let me break this down for you with some practical examples.",
+    "I'd be happy to help you understand this concept better. From my experience, the most important thing is to start with a solid foundation and build incrementally. Here's what I recommend based on current best practices.",
+    "This is an interesting topic that comes up frequently in web development. The approach depends on your specific use case, but there are some universal principles we can apply. Let me explain the key considerations.",
+    "Great choice of topic! This is something many developers struggle with initially. The good news is that once you understand the fundamentals, it becomes much clearer. Let's explore this together.",
+    "Excellent question! There are several ways to approach this, and I'll walk you through the most effective ones. The key is understanding the tradeoffs between different solutions."
+];
+const suggestions = [
+    "What are the latest trends in AI?",
+    "How does machine learning work?",
+    "Explain quantum computing basics",
+    "Best practices for React development",
+    "Tell me about TypeScript benefits",
+    "How to optimize database queries?"
+];
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/Desktop/STHASI-T3/STHASI/src/lib/web-vitals.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "clearVitalsReport",
+    ()=>clearVitalsReport,
+    "getVitalsReport",
+    ()=>getVitalsReport,
+    "startVitalsReporting",
+    ()=>startVitalsReporting
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Desktop/STHASI-T3/STHASI/node_modules/web-vitals/dist/web-vitals.js [app-client] (ecmascript)");
+"use client";
+;
+let vitalsReport = {};
+function startVitalsReporting() {
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["onCLS"])((metric)=>{
+        vitalsReport.CLS = metric;
+        console.log("[Web-Vitals] CLS:", metric.value);
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["onFID"])((metric)=>{
+        vitalsReport.FID = metric;
+        console.log("[Web-Vitals] FID:", metric.value);
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["onFCP"])((metric)=>{
+        vitalsReport.FCP = metric;
+        console.log("[Web-Vitals] FCP:", metric.value);
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["onLCP"])((metric)=>{
+        vitalsReport.LCP = metric;
+        console.log("[Web-Vitals] LCP:", metric.value);
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["onTTFB"])((metric)=>{
+        vitalsReport.TTFB = metric;
+        console.log("[Web-Vitals] TTFB:", metric.value);
+    });
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$Desktop$2f$STHASI$2d$T3$2f$STHASI$2f$node_modules$2f$web$2d$vitals$2f$dist$2f$web$2d$vitals$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["onINP"])((metric)=>{
+        vitalsReport.INP = metric;
+        console.log("[Web-Vitals] INP:", metric.value);
+    });
+}
+function getVitalsReport() {
+    return vitalsReport;
+}
+function clearVitalsReport() {
+    vitalsReport = {};
+}
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+]);
+
+//# sourceMappingURL=Desktop_STHASI-T3_STHASI_src_lib_e5461e85._.js.map

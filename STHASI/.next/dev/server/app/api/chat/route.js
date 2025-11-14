@@ -1,0 +1,12 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/chat/route.js")
+R.c("server/chunks/0d58e_@vercel_oidc_dist_289425c4._.js")
+R.c("server/chunks/0d58e_next_dist_00fbf636._.js")
+R.c("server/chunks/0d58e_@opentelemetry_api_build_esm_e32d8a64._.js")
+R.c("server/chunks/0d58e_zod_634ebc41._.js")
+R.c("server/chunks/0d58e_@ai-sdk_a15575e1._.js")
+R.c("server/chunks/0d58e_ai_dist_index_mjs_058e4723._.js")
+R.c("server/chunks/0d58e_d725203b._.js")
+R.c("server/chunks/[root-of-the-server]__366dac79._.js")
+R.c("server/chunks/3d860_STHASI-T3_STHASI__next-internal_server_app_api_chat_route_actions_cf26beb3.js")
+R.m("[project]/Desktop/STHASI-T3/STHASI/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Desktop/STHASI-T3/STHASI/src/app/api/chat/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/Desktop/STHASI-T3/STHASI/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Desktop/STHASI-T3/STHASI/src/app/api/chat/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
