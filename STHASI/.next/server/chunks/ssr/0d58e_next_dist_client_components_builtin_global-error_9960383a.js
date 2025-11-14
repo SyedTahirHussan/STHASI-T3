@@ -1,3 +1,0 @@
-module.exports=[27356,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(58817);a.n(d("[project]/Desktop/STHASI-T3/STHASI/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},10209,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(58817);a.n(d("[project]/Desktop/STHASI-T3/STHASI/node_modules/next/dist/client/components/builtin/global-error.js"))},16759,a=>{"use strict";a.i(27356);var b=a.i(10209);a.n(b)}];
-
-//# sourceMappingURL=0d58e_next_dist_client_components_builtin_global-error_9960383a.js.map
